@@ -23,6 +23,9 @@
             <application version="1" xml:id="lets-encode">
                <name xml:id="name-1">Let's Encode!</name>
             </application>
+            <application xml:id="app-uploaded-encoding">
+               <name>Uploaded encoding</name>
+            </application>
          </appInfo>
       </encodingDesc>
       <manifestationList xml:id="manifestationList-1">
@@ -125,230 +128,192 @@
       <body xml:id="body-1">
          <mdiv xml:id="mdiv-1" n="1">
             <score xml:id="score-1">
-               <scoreDef xml:id="scoreDef-1">
+               <scoreDef xml:id="scoreDef-1" keysig="1s" meter.count="3" meter.unit="4">
                   <staffGrp xml:id="scoreDef-1-staffGrp-1">
-                     <staffDef xml:id="scoreDef-1-staffDef-1" n="1" lines="5" clef.shape="G" clef.line="2" meter.count="4" meter.unit="4"/>
+                     <staffGrp xml:id="scoreDef-1-staffGrp-2" symbol="brace" bar.thru="true">
+                        <staffDef xml:id="scoreDef-1-staffDef-1" n="1" lines="5" clef.shape="G" clef.line="2" meter.count="3" meter.unit="4">
+                           <label xml:id="scoreDef-1-label-1">Violino principale</label>
+                        </staffDef>
+                        <staffDef xml:id="scoreDef-1-staffDef-2" n="2" lines="5" clef.shape="C" clef.line="3" meter.count="6" meter.unit="8">
+                           <label xml:id="scoreDef-1-label-2">Viola</label>
+                        </staffDef>
+                     </staffGrp>
+                     <staffDef xml:id="scoreDef-1-staffDef-3" n="3" lines="5" clef.shape="F" clef.line="4" keysig="3s" trans.diat="-1" trans.semi="-2" meter.count="3" meter.unit="4">
+                        <label xml:id="scoreDef-1-label-3">Violoncello</label>
+                     </staffDef>
                   </staffGrp>
                </scoreDef>
                <section xml:id="section-1">
-                  <pb xml:id="pb-1" n="1" facs="#surface-1"/>
-                  <measure xml:id="measure-1" n="1" facs="#zone-1-1">
-                     <staff xml:id="measure-1-staff-1" n="1">
-                        <layer xml:id="measure-1-layer-1" n="1">
-                           <mRest xml:id="measure-1-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-2" n="2" facs="#zone-1-2">
-                     <staff xml:id="measure-2-staff-1" n="1">
-                        <layer xml:id="measure-2-layer-1" n="1">
-                           <mRest xml:id="measure-2-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-3" n="3" facs="#zone-1-3">
-                     <staff xml:id="measure-3-staff-1" n="1">
-                        <layer xml:id="measure-3-layer-1" n="1">
-                           <mRest xml:id="measure-3-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-4" n="4" facs="#zone-1-4">
-                     <staff xml:id="measure-4-staff-1" n="1">
-                        <layer xml:id="measure-4-layer-1" n="1">
-                           <mRest xml:id="measure-4-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <sb xml:id="sb-1-5" n="1"/>
-                  <measure xml:id="measure-5" n="5" facs="#zone-1-5">
-                     <staff xml:id="measure-5-staff-1" n="1">
-                        <layer xml:id="measure-5-layer-1" n="1">
-                           <mRest xml:id="measure-5-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-6" n="6" facs="#zone-1-6">
-                     <staff xml:id="measure-6-staff-1" n="1">
-                        <layer xml:id="measure-6-layer-1" n="1">
-                           <mRest xml:id="measure-6-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-7" n="7" facs="#zone-1-7">
-                     <staff xml:id="measure-7-staff-1" n="1">
-                        <layer xml:id="measure-7-layer-1" n="1">
-                           <mRest xml:id="measure-7-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-8" n="8" facs="#zone-1-8">
-                     <staff xml:id="measure-8-staff-1" n="1">
-                        <layer xml:id="measure-8-layer-1" n="1">
-                           <mRest xml:id="measure-8-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <sb xml:id="sb-1-9" n="2"/>
-                  <measure xml:id="measure-9" n="9" facs="#zone-1-9">
-                     <staff xml:id="measure-9-staff-1" n="1">
-                        <layer xml:id="measure-9-layer-1" n="1">
-                           <mRest xml:id="measure-9-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-10" n="10" facs="#zone-1-10">
-                     <staff xml:id="measure-10-staff-1" n="1">
-                        <layer xml:id="measure-10-layer-1" n="1">
-                           <mRest xml:id="measure-10-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-11" n="11" facs="#zone-1-11">
-                     <staff xml:id="measure-11-staff-1" n="1">
-                        <layer xml:id="measure-11-layer-1" n="1">
-                           <mRest xml:id="measure-11-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-12" n="12" facs="#zone-1-12">
-                     <staff xml:id="measure-12-staff-1" n="1">
-                        <layer xml:id="measure-12-layer-1" n="1">
-                           <mRest xml:id="measure-12-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <sb xml:id="sb-1-13" n="3"/>
-                  <measure xml:id="measure-13" n="13" facs="#zone-1-13">
-                     <staff xml:id="measure-13-staff-1" n="1">
-                        <layer xml:id="measure-13-layer-1" n="1">
-                           <mRest xml:id="measure-13-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-14" n="14" facs="#zone-1-14">
-                     <staff xml:id="measure-14-staff-1" n="1">
-                        <layer xml:id="measure-14-layer-1" n="1">
-                           <mRest xml:id="measure-14-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-15" n="15" facs="#zone-1-15">
-                     <staff xml:id="measure-15-staff-1" n="1">
-                        <layer xml:id="measure-15-layer-1" n="1">
-                           <mRest xml:id="measure-15-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-16" n="16" facs="#zone-1-16">
-                     <staff xml:id="measure-16-staff-1" n="1">
-                        <layer xml:id="measure-16-layer-1" n="1">
-                           <mRest xml:id="measure-16-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <pb xml:id="pb-2" n="2" facs="#surface-2"/>
-                  <measure xml:id="measure-17" n="17" facs="#zone-2-1">
-                     <staff xml:id="measure-17-staff-1" n="1">
-                        <layer xml:id="measure-17-layer-1" n="1">
-                           <mRest xml:id="measure-17-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-18" n="18" facs="#zone-2-2">
-                     <staff xml:id="measure-18-staff-1" n="1">
-                        <layer xml:id="measure-18-layer-1" n="1">
-                           <mRest xml:id="measure-18-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-19" n="19" facs="#zone-2-3">
-                     <staff xml:id="measure-19-staff-1" n="1">
-                        <layer xml:id="measure-19-layer-1" n="1">
-                           <mRest xml:id="measure-19-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-20" n="20" facs="#zone-2-4">
-                     <staff xml:id="measure-20-staff-1" n="1">
-                        <layer xml:id="measure-20-layer-1" n="1">
-                           <mRest xml:id="measure-20-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <sb xml:id="sb-2-5" n="4"/>
-                  <measure xml:id="measure-21" n="21" facs="#zone-2-5">
-                     <staff xml:id="measure-21-staff-1" n="1">
-                        <layer xml:id="measure-21-layer-1" n="1">
-                           <mRest xml:id="measure-21-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-22" n="22" facs="#zone-2-6">
-                     <staff xml:id="measure-22-staff-1" n="1">
-                        <layer xml:id="measure-22-layer-1" n="1">
-                           <mRest xml:id="measure-22-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-23" n="23" facs="#zone-2-7">
-                     <staff xml:id="measure-23-staff-1" n="1">
-                        <layer xml:id="measure-23-layer-1" n="1">
-                           <mRest xml:id="measure-23-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <sb xml:id="sb-2-8" n="5"/>
-                  <measure xml:id="measure-24" n="24" facs="#zone-2-8">
-                     <staff xml:id="measure-24-staff-1" n="1">
-                        <layer xml:id="measure-24-layer-1" n="1">
-                           <mRest xml:id="measure-24-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-25" n="25" facs="#zone-2-9">
-                     <staff xml:id="measure-25-staff-1" n="1">
-                        <layer xml:id="measure-25-layer-1" n="1">
-                           <mRest xml:id="measure-25-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-26" n="26" facs="#zone-2-10">
-                     <staff xml:id="measure-26-staff-1" n="1">
-                        <layer xml:id="measure-26-layer-1" n="1">
-                           <mRest xml:id="measure-26-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-27" n="27" facs="#zone-2-11">
-                     <staff xml:id="measure-27-staff-1" n="1">
-                        <layer xml:id="measure-27-layer-1" n="1">
-                           <mRest xml:id="measure-27-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <sb xml:id="sb-2-12" n="6"/>
-                  <measure xml:id="measure-28" n="28" facs="#zone-2-12">
-                     <staff xml:id="measure-28-staff-1" n="1">
-                        <layer xml:id="measure-28-layer-1" n="1">
-                           <mRest xml:id="measure-28-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-29" n="29" facs="#zone-2-13">
-                     <staff xml:id="measure-29-staff-1" n="1">
-                        <layer xml:id="measure-29-layer-1" n="1">
-                           <mRest xml:id="measure-29-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-30" n="30" facs="#zone-2-14">
-                     <staff xml:id="measure-30-staff-1" n="1">
-                        <layer xml:id="measure-30-layer-1" n="1">
-                           <mRest xml:id="measure-30-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
+               <pb xml:id="pb-1" n="1" facs="#surface-1"/>
+               <measure xml:id="measure-1" n="1" facs="#zone-1-1">
+                  <staff xml:id="u-staff-1" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-1" n="1"><note xml:id="n1" dur="2" oct="5" pname="e"/><note xml:id="n2" dur="4" oct="5" pname="d"/></layer></staff>
+                  <staff xml:id="u-staff-2" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-2" n="1"><note xml:id="n3" dur="8" oct="4" pname="e"/><note xml:id="n4" dur="8" oct="4" pname="g"/><note xml:id="n5" dur="8" oct="4" pname="g"/><note xml:id="n6" dur="4" dots="1" oct="4" pname="e"/></layer></staff>
+                  <staff xml:id="u-staff-3" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-3" n="1"><note xml:id="n7" dur="4" oct="3" pname="c"/><note xml:id="n8" dur="8" oct="3" pname="e"/><note xml:id="n9" dur="8" oct="3" pname="c"/><note xml:id="n10" dur="4" oct="2" pname="b"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-2" n="2" facs="#zone-1-2">
+                  <staff xml:id="u-staff-5" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-5" n="1"><note xml:id="n14" dur="4" oct="5" pname="e"/><note xml:id="n15" dur="8" oct="5" pname="c"/><note xml:id="n16" dur="8" oct="5" pname="d"/><note xml:id="n17" dur="4" oct="5" pname="c"/></layer></staff>
+                  <staff xml:id="u-staff-6" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-6" n="1"><note xml:id="n18" dur="4" dots="1" oct="4" pname="g"/><note xml:id="n19" dur="4" dots="1" oct="4" pname="f"/></layer></staff>
+                  <staff xml:id="u-staff-7" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-7" n="1"><note xml:id="n20" dur="4" oct="2" pname="a"/><note xml:id="n21" dur="8" oct="2" pname="g"/><note xml:id="n22" dur="8" oct="2" pname="a"/><note xml:id="n23" dur="4" oct="2" pname="g"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-3" n="3" facs="#zone-1-3">
+                  <staff xml:id="u-staff-9" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-9" n="1"><note xml:id="n27" dur="4" oct="4" pname="b"/><note xml:id="n28" dur="8" oct="4" pname="a"/><note xml:id="n29" dur="8" oct="4" pname="f"/><note xml:id="n30" dur="4" oct="4" pname="f"/></layer></staff>
+                  <staff xml:id="u-staff-10" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-10" n="1"><note xml:id="n31" dur="4" dots="1" oct="4" pname="e"/><note xml:id="n32" dur="4" dots="1" oct="4" pname="d"/></layer></staff>
+                  <staff xml:id="u-staff-11" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-11" n="1"><note xml:id="n33" dur="4" dots="1" oct="2" pname="g"/><note xml:id="n34" dur="8" oct="2" pname="g"/><note xml:id="n35" dur="4" oct="2" pname="g"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-4" n="4" facs="#zone-1-4">
+                  <staff xml:id="u-staff-13" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-13" n="1"><note xml:id="n39" dur="4" oct="4" pname="f"/><note xml:id="n40" dur="8" oct="4" pname="f"/><note xml:id="n41" dur="8" oct="4" pname="f"/><note xml:id="n42" dur="4" oct="4" pname="g"/></layer></staff>
+                  <staff xml:id="u-staff-14" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-14" n="1"><note xml:id="n43" dur="4" dots="1" oct="4" pname="c"/><note xml:id="n44" dur="4" dots="1" oct="3" pname="b"/></layer></staff>
+                  <staff xml:id="u-staff-15" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-15" n="1"><note xml:id="n45" dur="4" oct="2" pname="g"/><note xml:id="n46" dur="4" oct="2" pname="g"/><note xml:id="n47" dur="4" oct="2" pname="a"/></layer></staff>
+               </measure>
+               <sb xml:id="sb-1-5" n="1"/>
+               <measure xml:id="measure-5" n="5" facs="#zone-1-5">
+                  <staff xml:id="u-staff-17" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-17" n="1"><note xml:id="n51" dur="2" oct="4" pname="f"/><note xml:id="n52" dur="4" oct="4" pname="f"/></layer></staff>
+                  <staff xml:id="u-staff-18" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-18" n="1"><note xml:id="n53" dur="4" oct="3" pname="a"/><note xml:id="n54" dur="8" oct="3" pname="b"/><note xml:id="n55" dur="4" oct="4" pname="d"/><note xml:id="n56" dur="8" oct="4" pname="c"/></layer></staff>
+                  <staff xml:id="u-staff-19" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-19" n="1"><note xml:id="n57" dur="4" dots="1" oct="2" pname="b"/><note xml:id="n58" dur="8" oct="3" pname="c"/><note xml:id="n59" dur="4" oct="3" pname="e"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-6" n="6" facs="#zone-1-6">
+                  <staff xml:id="staff-1" n="1"><layer xml:id="layer-1" n="1"/></staff>
+                  <staff xml:id="staff-2" n="2"><layer xml:id="layer-2" n="1"/></staff>
+                  <staff xml:id="staff-3" n="3"><layer xml:id="layer-3" n="1"/></staff>
+               </measure>
+               <measure xml:id="measure-7" n="7" facs="#zone-1-7">
+                  <staff xml:id="u-staff-21" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-21" n="1"><note xml:id="n75" dur="4" dots="1" oct="4" pname="g"/><note xml:id="n76" dur="8" oct="4" pname="f"/><note xml:id="n77" dur="4" oct="4" pname="g"/></layer></staff>
+                  <staff xml:id="u-staff-22" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-22" n="1"><note xml:id="n78" dur="4" oct="4" pname="f"/><note xml:id="n79" dur="8" oct="4" pname="e"/><note xml:id="n80" dur="4" oct="4" pname="f"/><note xml:id="n81" dur="8" oct="4" pname="d"/></layer></staff>
+                  <staff xml:id="u-staff-23" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-23" n="1"><note xml:id="n82" dur="2" oct="3" pname="e"/><note xml:id="n83" dur="4" oct="3" pname="c"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-8" n="8" facs="#zone-1-8" right="dbl">
+                  <staff xml:id="u-staff-25" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-25" n="1"><note xml:id="n88" dur="2" oct="4" pname="f"/><note xml:id="n89" dur="4" oct="4" pname="f"/></layer></staff>
+                  <staff xml:id="u-staff-26" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-26" n="1"><note xml:id="n90" dur="4" oct="4" pname="f"/><note xml:id="n91" dur="8" oct="4" pname="g"/><note xml:id="n92" dur="4" oct="4" pname="e"/><note xml:id="n93" dur="8" oct="4" pname="d"/></layer></staff>
+                  <staff xml:id="u-staff-27" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-27" n="1"><note xml:id="n94" dur="2" oct="2" pname="b"/><note xml:id="n95" dur="4" oct="2" pname="a"/></layer></staff>
+               </measure>
+               <sb xml:id="sb-1-9" n="2"/>
+               <measure xml:id="measure-9" n="9" facs="#zone-1-9">
+                  <staff xml:id="u-staff-29" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-29" n="1"><note xml:id="n99" dur="4" oct="4" pname="f"/><note xml:id="n100" dur="8" oct="4" pname="g"/><note xml:id="n101" dur="8" oct="4" pname="f"/></layer></staff>
+                  <staff xml:id="u-staff-30" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-30" n="1"><note xml:id="n102" dur="4" oct="3" pname="b"/><note xml:id="n103" dur="8" oct="3" pname="g"/><note xml:id="n104" dur="8" oct="3" pname="a"/></layer></staff>
+                  <staff xml:id="u-staff-31" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-31" n="1"><note xml:id="n105" dur="4" oct="2" pname="b"/><note xml:id="n106" dur="8" oct="2" pname="g"/><note xml:id="n107" dur="8" oct="2" pname="g"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-10" n="10" facs="#zone-1-10">
+                  <staff xml:id="u-staff-33" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-33" n="1"><note xml:id="n111" dur="8" oct="4" pname="a"/><note xml:id="n112" dur="8" oct="4" pname="b"/><note xml:id="n113" dur="4" oct="4" pname="a"/></layer></staff>
+                  <staff xml:id="u-staff-34" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-34" n="1"><note xml:id="n114" dur="4" oct="4" pname="c"/><note xml:id="n115" dur="4" oct="3" pname="a"/></layer></staff>
+                  <staff xml:id="u-staff-35" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-35" n="1"><note xml:id="n116" dur="8" oct="2" pname="g"/><note xml:id="n117" dur="8" oct="2" pname="g"/><note xml:id="n118" dur="4" oct="2" pname="g"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-11" n="11" facs="#zone-1-11">
+                  <staff xml:id="u-staff-37" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-37" n="1"><note xml:id="n122" dur="8" oct="4" pname="f"/><note xml:id="n123" dur="8" oct="4" pname="f"/><note xml:id="n124" dur="4" oct="4" pname="g"/></layer></staff>
+                  <staff xml:id="u-staff-38" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-38" n="1"><note xml:id="n125" dur="8" oct="3" pname="g"/><note xml:id="n126" dur="8" oct="3" pname="f"/><note xml:id="n127" dur="4" oct="3" pname="g"/></layer></staff>
+                  <staff xml:id="u-staff-39" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-39" n="1"><note xml:id="n128" dur="8" oct="2" pname="g"/><note xml:id="n129" dur="8" oct="2" pname="a"/><note xml:id="n130" dur="4" oct="2" pname="b"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-12" n="12" facs="#zone-1-12">
+                  <staff xml:id="u-staff-41" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-41" n="1"><note xml:id="n133" dur="8" oct="4" pname="b"/><note xml:id="n134" dur="8" oct="5" pname="d"/><note xml:id="n135" dur="4" oct="5" pname="c"/></layer></staff>
+                  <staff xml:id="u-staff-42" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-42" n="1"><note xml:id="n136" dur="8" oct="3" pname="f"/><note xml:id="n137" dur="8" oct="3" pname="f"/><note xml:id="n138" dur="4" oct="3" pname="g"/></layer></staff>
+                  <staff xml:id="u-staff-43" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-43" n="1"><note xml:id="n139" dur="8" oct="2" pname="a"/><note xml:id="n140" dur="8" oct="2" pname="g"/><note xml:id="n141" dur="4" oct="2" pname="a"/></layer></staff>
+               </measure>
+               <sb xml:id="sb-1-13" n="3"/>
+               <scoreDef xml:id="scoredef-change-1" keysig="3f">
+                  <staffGrp xml:id="scoredef-change-1-staffGrp-1">
+                     <staffDef xml:id="scoredef-change-1-staffDef-1" n="3" keysig="1f"/>
+                  </staffGrp>
+               </scoreDef>
+               <measure xml:id="measure-13" n="13" facs="#zone-1-13">
+                  <staff xml:id="u-staff-45" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-45" n="1"><note xml:id="n145" dur="8" oct="4" pname="b"/><note xml:id="n146" dur="8" oct="4" pname="g"/><note xml:id="n147" dur="4" oct="4" pname="a"/></layer></staff>
+                  <staff xml:id="u-staff-46" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-46" n="1"><note xml:id="n148" dur="8" oct="3" pname="a"/><note xml:id="n149" dur="8" oct="3" pname="b"/><note xml:id="n150" dur="4" oct="4" pname="c"/></layer></staff>
+                  <staff xml:id="u-staff-47" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-47" n="1"><note xml:id="n151" dur="8" oct="2" pname="g"/><note xml:id="n152" dur="8" oct="2" pname="g"/><note xml:id="n153" dur="4" oct="2" pname="b"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-14" n="14" facs="#zone-1-14">
+                  <staff xml:id="u-staff-49" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-49" n="1"><note xml:id="n157" dur="8" oct="4" pname="b"/><note xml:id="n158" dur="8" oct="5" pname="d"/><note xml:id="n159" dur="4" oct="5" pname="f"/></layer></staff>
+                  <staff xml:id="u-staff-50" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-50" n="1"><note xml:id="n160" dur="8" oct="4" pname="d"/><note xml:id="n161" dur="8" oct="4" pname="c"/><note xml:id="n162" dur="4" oct="4" pname="e"/></layer></staff>
+                  <staff xml:id="u-staff-51" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-51" n="1"><note xml:id="n163" dur="4" oct="2" pname="a"/><note xml:id="n164" dur="8" oct="2" pname="g"/><note xml:id="n165" dur="8" oct="2" pname="b"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-15" n="15" facs="#zone-1-15">
+                  <staff xml:id="u-staff-53" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-53" n="1"><note xml:id="n168" dur="8" oct="5" pname="g"/><note xml:id="n169" dur="8" oct="5" pname="f"/><note xml:id="n170" dur="4" oct="5" pname="e"/></layer></staff>
+                  <staff xml:id="u-staff-54" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-54" n="1"><note xml:id="n171" dur="4" oct="4" pname="d"/><note xml:id="n172" dur="8" oct="4" pname="e"/><note xml:id="n173" dur="8" oct="4" pname="d"/></layer></staff>
+                  <staff xml:id="u-staff-55" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-55" n="1"><note xml:id="n174" dur="4" oct="3" pname="d"/><note xml:id="n175" dur="8" oct="3" pname="f"/><note xml:id="n176" dur="8" oct="3" pname="e"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-16" n="16" facs="#zone-1-16" right="end">
+                  <staff xml:id="u-staff-57" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-57" n="1"><note xml:id="n180" dur="4" oct="5" pname="g"/><note xml:id="n181" dur="4" oct="5" pname="g"/></layer></staff>
+                  <staff xml:id="u-staff-58" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-58" n="1"><note xml:id="n182" dur="4" oct="4" pname="c"/><note xml:id="n183" dur="4" oct="3" pname="b"/></layer></staff>
+                  <staff xml:id="u-staff-59" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-59" n="1"><note xml:id="n184" dur="4" oct="3" pname="g"/><note xml:id="n185" dur="4" oct="3" pname="a"/></layer></staff>
+               </measure>
+               <pb xml:id="pb-2" n="2" facs="#surface-2"/>
+               <scoreDef xml:id="scoredef-change-2" meter.count="4" meter.unit="4">
+                  <staffGrp xml:id="scoredef-change-2-staffGrp-1">
+                     <staffDef xml:id="scoredef-change-2-staffDef-1" n="1" keysig="1f"/>
+                  </staffGrp>
+               </scoreDef>
+               <scoreDef xml:id="u-scoreDef-4"><staffGrp xml:id="staffGrp-1"><staffDef xml:id="u-staffDef-5" n="1" lines="5"><label xml:id="u-label-5">Clarinetto</label><clef xml:id="u-clef-5" shape="G" line="2"/></staffDef><staffDef xml:id="u-staffDef-6" n="2" lines="5"><label xml:id="u-label-6">Pianoforte</label><clef xml:id="u-clef-6" shape="G" line="2"/></staffDef></staffGrp></scoreDef>
+               <measure xml:id="measure-17" n="17" facs="#zone-2-1">
+                  <staff xml:id="u-staff-61" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-61" n="1"><note xml:id="n188" dur="2" oct="5" pname="e"/><note xml:id="n189" dur="4" oct="5" pname="d"/><note xml:id="n190" dur="4" oct="5" pname="c"/></layer></staff>
+                  <staff xml:id="u-staff-62" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-62" n="1"><note xml:id="n191" dur="4" oct="4" pname="b"/><note xml:id="n192" dur="4" oct="5" pname="d"/><note xml:id="n193" dur="4" oct="4" pname="b"/><note xml:id="n194" dur="4" oct="4" pname="a"/></layer></staff>
+                  <staff xml:id="u-staff-63" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-63" n="1"><note xml:id="n195" dur="4" oct="3" pname="e"/><note xml:id="n196" dur="4" oct="3" pname="f"/><note xml:id="n197" dur="2" oct="3" pname="d"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-18" n="18" facs="#zone-2-2">
+                  <staff xml:id="u-staff-64" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-64" n="1"><note xml:id="n198" dur="2" oct="5" pname="d"/><note xml:id="n199" dur="4" oct="5" pname="e"/><note xml:id="n200" dur="4" oct="5" pname="g"/></layer></staff>
+                  <staff xml:id="u-staff-65" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-65" n="1"><note xml:id="n201" dur="4" oct="5" pname="c"/><note xml:id="n202" dur="4" oct="5" pname="d"/><note xml:id="n203" dur="4" oct="5" pname="c"/><note xml:id="n204" dur="4" oct="5" pname="e"/></layer></staff>
+                  <staff xml:id="u-staff-66" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-66" n="1"><note xml:id="n205" dur="2" oct="3" pname="f"/><note xml:id="n206" dur="4" oct="3" pname="g"/><note xml:id="n207" dur="4" oct="3" pname="f"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-19" n="19" facs="#zone-2-3">
+                  <staff xml:id="u-staff-67" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-67" n="1"><note xml:id="n208" dur="4" oct="5" pname="f"/><note xml:id="n209" dur="4" oct="5" pname="d"/><note xml:id="n210" dur="4" oct="4" pname="b"/><note xml:id="n211" dur="4" oct="4" pname="a"/></layer></staff>
+                  <staff xml:id="u-staff-68" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-68" n="1"><note xml:id="n212" dur="4" oct="5" pname="f"/><note xml:id="n213" dur="4" oct="5" pname="d"/><note xml:id="n214" dur="2" oct="5" pname="f"/></layer></staff>
+                  <staff xml:id="u-staff-69" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-69" n="1"><note xml:id="n215" dur="2" oct="3" pname="a"/><note xml:id="n216" dur="4" oct="3" pname="f"/><note xml:id="n217" dur="4" oct="3" pname="e"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-20" n="20" facs="#zone-2-4">
+                  <staff xml:id="u-staff-70" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-70" n="1"><note xml:id="n218" dur="4" oct="5" pname="c"/><note xml:id="n219" dur="4" oct="4" pname="b"/><note xml:id="n220" dur="4" oct="5" pname="d"/><note xml:id="n221" dur="4" oct="5" pname="e"/></layer></staff>
+                  <staff xml:id="u-staff-71" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-71" n="1"><note xml:id="n222" dur="4" oct="5" pname="e"/><note xml:id="n223" dur="4" oct="5" pname="d"/><note xml:id="n224" dur="4" oct="5" pname="e"/><note xml:id="n225" dur="4" oct="5" pname="d"/></layer></staff>
+                  <staff xml:id="u-staff-72" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-72" n="1"><note xml:id="n226" dur="2" oct="3" pname="c"/><note xml:id="n227" dur="4" oct="2" pname="b"/><note xml:id="n228" dur="4" oct="3" pname="d"/></layer></staff>
+               </measure>
+               <sb xml:id="sb-2-5" n="4"/>
+               <measure xml:id="measure-21" n="21" facs="#zone-2-5">
+                  <staff xml:id="u-staff-73" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-73" n="1"><note xml:id="n229" dur="4" oct="5" pname="f"/><note xml:id="n230" dur="4" oct="5" pname="d"/><note xml:id="n231" dur="4" oct="5" pname="e"/><note xml:id="n232" dur="4" oct="5" pname="f"/></layer></staff>
+                  <staff xml:id="u-staff-74" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-74" n="1"><note xml:id="n233" dur="4" oct="4" pname="b"/><note xml:id="n234" dur="4" oct="4" pname="a"/><note xml:id="n235" dur="4" oct="4" pname="b"/><note xml:id="n236" dur="4" oct="5" pname="d"/></layer></staff>
+                  <staff xml:id="u-staff-75" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-75" n="1"><note xml:id="n237" dur="4" oct="3" pname="e"/><note xml:id="n238" dur="4" oct="3" pname="c"/><note xml:id="n239" dur="4" oct="2" pname="a"/><note xml:id="n240" dur="4" oct="2" pname="b"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-22" n="22" facs="#zone-2-6">
+                  <staff xml:id="u-staff-76" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-76" n="1"><note xml:id="n241" dur="4" oct="5" pname="e"/><note xml:id="n242" dur="4" oct="5" pname="d"/><note xml:id="n243" dur="4" oct="4" pname="b"/><note xml:id="n244" dur="4" oct="4" pname="g"/></layer></staff>
+                  <staff xml:id="u-staff-77" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-77" n="1"><note xml:id="n245" dur="4" oct="5" pname="e"/><note xml:id="n246" dur="4" oct="5" pname="c"/><note xml:id="n247" dur="4" oct="5" pname="d"/><note xml:id="n248" dur="4" oct="4" pname="b"/></layer></staff>
+                  <staff xml:id="u-staff-78" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-78" n="1"><note xml:id="n249" dur="4" oct="3" pname="c"/><note xml:id="n250" dur="4" oct="3" pname="d"/><note xml:id="n251" dur="2" oct="3" pname="c"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-23" n="23" facs="#zone-2-7" right="dbl">
+                  <staff xml:id="u-staff-79" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-79" n="1"><note xml:id="n252" dur="2" oct="4" pname="g"/><note xml:id="n253" dur="4" oct="4" pname="a"/><note xml:id="n254" dur="4" oct="4" pname="g"/></layer></staff>
+                  <staff xml:id="u-staff-80" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-80" n="1"><note xml:id="n255" dur="4" oct="4" pname="g"/><note xml:id="n256" dur="4" oct="4" pname="b"/><note xml:id="n257" dur="2" oct="5" pname="c"/></layer></staff>
+                  <staff xml:id="u-staff-81" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-81" n="1"><note xml:id="n258" dur="4" oct="2" pname="b"/><note xml:id="n259" dur="4" oct="3" pname="c"/><note xml:id="n260" dur="4" oct="3" pname="e"/><note xml:id="n261" dur="4" oct="3" pname="c"/></layer></staff>
+               </measure>
+               <sb xml:id="sb-2-8" n="5"/>
+               <scoreDef xml:id="scoredef-change-3" meter.count="3" meter.unit="4"/>
+               <measure xml:id="measure-24" n="24" facs="#zone-2-8">
+                  <staff xml:id="u-staff-82" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-82" n="1"><note xml:id="n262" dur="4" oct="4" pname="g"/><note xml:id="n263" dur="4" oct="4" pname="a"/><note xml:id="n264" dur="4" oct="5" pname="c"/></layer></staff>
+                  <staff xml:id="u-staff-83" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-83" n="1"><note xml:id="n265" dur="4" dots="1" oct="5" pname="e"/><note xml:id="n266" dur="8" oct="5" pname="d"/><note xml:id="n267" dur="4" oct="5" pname="f"/></layer></staff>
+                  <staff xml:id="u-staff-84" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-84" n="1"><note xml:id="n268" dur="4" oct="2" pname="a"/><note xml:id="n269" dur="4" oct="3" pname="c"/><note xml:id="n270" dur="4" oct="3" pname="d"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-25" n="25" facs="#zone-2-9">
+                  <staff xml:id="u-staff-85" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-85" n="1"><note xml:id="n271" dur="4" dots="1" oct="4" pname="b"/><note xml:id="n272" dur="8" oct="5" pname="c"/><note xml:id="n273" dur="4" oct="5" pname="d"/></layer></staff>
+                  <staff xml:id="u-staff-86" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-86" n="1"><note xml:id="n274" dur="4" oct="5" pname="g"/><note xml:id="n275" dur="4" oct="5" pname="f"/><note xml:id="n276" dur="4" oct="5" pname="g"/></layer></staff>
+                  <staff xml:id="u-staff-87" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-87" n="1"><note xml:id="n277" dur="4" oct="3" pname="c"/><note xml:id="n278" dur="4" oct="2" pname="a"/><note xml:id="n279" dur="4" oct="2" pname="b"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-26" n="26" facs="#zone-2-10">
+                  <staff xml:id="u-staff-88" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-88" n="1"><note xml:id="n280" dur="2" oct="5" pname="e"/><note xml:id="n281" dur="4" oct="5" pname="d"/></layer></staff>
+                  <staff xml:id="u-staff-89" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-89" n="1"><note xml:id="n282" dur="4" oct="5" pname="f"/><note xml:id="n283" dur="8" oct="5" pname="g"/><note xml:id="n284" dur="8" oct="5" pname="g"/><note xml:id="n285" dur="4" oct="5" pname="e"/></layer></staff>
+                  <staff xml:id="u-staff-90" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-90" n="1"><note xml:id="n286" dur="4" oct="3" pname="c"/><note xml:id="n287" dur="8" oct="2" pname="b"/><note xml:id="n288" dur="8" oct="2" pname="g"/><note xml:id="n289" dur="4" oct="2" pname="a"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-27" n="27" facs="#zone-2-11">
+                  <staff xml:id="u-staff-91" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-91" n="1"><note xml:id="n290" dur="4" oct="5" pname="c"/><note xml:id="n291" dur="4" oct="4" pname="b"/><note xml:id="n292" dur="4" oct="5" pname="c"/></layer></staff>
+                  <staff xml:id="u-staff-92" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-92" n="1"><note xml:id="n293" dur="2" oct="5" pname="d"/><note xml:id="n294" dur="4" oct="4" pname="b"/></layer></staff>
+                  <staff xml:id="u-staff-93" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-93" n="1"><note xml:id="n295" dur="2" oct="3" pname="c"/><note xml:id="n296" dur="4" oct="2" pname="b"/></layer></staff>
+               </measure>
+               <sb xml:id="sb-2-12" n="6"/>
+               <measure xml:id="measure-28" n="28" facs="#zone-2-12">
+                  <staff xml:id="u-staff-94" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-94" n="1"><note xml:id="n297" dur="4" oct="5" pname="d"/><note xml:id="n298" dur="4" oct="4" pname="b"/><note xml:id="n299" dur="4" oct="4" pname="g"/></layer></staff>
+                  <staff xml:id="u-staff-95" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-95" n="1"><note xml:id="n300" dur="4" oct="5" pname="c"/><note xml:id="n301" dur="8" oct="5" pname="d"/><note xml:id="n302" dur="8" oct="5" pname="e"/><note xml:id="n303" dur="4" oct="5" pname="d"/></layer></staff>
+                  <staff xml:id="u-staff-96" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-96" n="1"><note xml:id="n304" dur="4" dots="1" oct="3" pname="c"/><note xml:id="n305" dur="8" oct="3" pname="e"/><note xml:id="n306" dur="4" oct="3" pname="c"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-29" n="29" facs="#zone-2-13">
+                  <staff xml:id="u-staff-97" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-97" n="1"><note xml:id="n307" dur="4" oct="4" pname="b"/><note xml:id="n308" dur="8" oct="4" pname="a"/><note xml:id="n309" dur="8" oct="4" pname="g"/><note xml:id="n310" dur="4" oct="4" pname="a"/></layer></staff>
+                  <staff xml:id="u-staff-98" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-98" n="1"><note xml:id="n311" dur="2" oct="5" pname="e"/><note xml:id="n312" dur="4" oct="5" pname="d"/></layer></staff>
+                  <staff xml:id="u-staff-99" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-99" n="1"><note xml:id="n313" dur="4" dots="1" oct="3" pname="e"/><note xml:id="n314" dur="8" oct="3" pname="d"/><note xml:id="n315" dur="4" oct="3" pname="c"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-30" n="30" facs="#zone-2-14" right="end">
+                  <staff xml:id="u-staff-100" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-100" n="1"><note xml:id="n316" dur="4" oct="5" pname="c"/><note xml:id="n317" dur="4" oct="4" pname="b"/><note xml:id="n318" dur="4" oct="4" pname="g"/></layer></staff>
+                  <staff xml:id="u-staff-101" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-101" n="1"><note xml:id="n319" dur="4" oct="4" pname="b"/><note xml:id="n320" dur="4" oct="4" pname="a"/><note xml:id="n321" dur="4" oct="4" pname="g"/></layer></staff>
+                  <staff xml:id="u-staff-102" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-102" n="1"><note xml:id="n322" dur="4" oct="2" pname="b"/><note xml:id="n323" dur="4" oct="2" pname="g"/><note xml:id="n324" dur="4" oct="2" pname="a"/></layer></staff>
+               </measure>
                </section>
             </score>
          </mdiv>
