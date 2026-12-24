@@ -49,6 +49,14 @@
                <p>Correct measure zones (P0001)</p>
             </changeDesc>
          </change>
+         <change n="3" isodate="2026-12-24">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Align the uploaded encoding (P0002): measures 1–5, 7–30 from the encoding, 6 empty</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
