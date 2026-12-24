@@ -7,3 +7,4 @@ timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input
 2026-12-24T09:09:13.340Z,P0002,,297915765,submit_encoding,accepted,,campaign.submitEncodingAlignment,1,"{""task_id"":""P0002"",""pins"":0}",6
 2026-12-24T09:09:47.310Z,P0002,,297915765,submit_encoding,rejected,wrong_state,campaign.submitEncodingAlignment,1,"{""task_id"":""P0002"",""pins"":0}",7
 2026-12-24T09:10:17.502Z,P0003,,297915765,claim_encoding,accepted,,campaign.claimTask,1,"{""task_id"":""P0003""}",8
+2026-12-24T09:10:56.066Z,P0003,,297915765,submit_encoding,accepted,,campaign.submitSegmentation,1,"{""task_id"":""P0003"",""movements"":1,""sections"":0}",9
